@@ -4,10 +4,9 @@ Join to play, write and share art with fellow VSMP lovers<br>
 (+15, requires minecraft java edition for the pluggins)
 
 <p align="center">
-<img src="https://f2.toyhou.se/file/f2-toyhou-se/images/132248971_29LwjlLnMhg5fmg.gif?1796313217"width="100" height="50">
-<img src="https://f2.toyhou.se/file/f2-toyhou-se/images/132249231_Dl5ZPhvtpq1iHhK.gif"width="100" height="50">
-<img src="https://f2.toyhou.se/file/f2-toyhou-se/images/132249591_YaEkTqqZzlfV1n1.gif"width="100" height="50">
-  
+<img src="https://64.media.tumblr.com/cde40514c80da65ebabe8d0c77209c4f/e361e2152b57b05c-9e/s100x200/a19f9ceb76d04924aeda9c035078dbad68ff5741.gifv"width="100" height="50">
+<img src="https://64.media.tumblr.com/f3531300a6a09c762c51297f10312936/e361e2152b57b05c-d8/s100x200/9ea120d20181851ddf3a1427c97e8eb625ce91fb.gifv"width="100" height="50">
+<img src="https://64.media.tumblr.com/2030501e63b8381c871d507dbd43361e/e361e2152b57b05c-88/s100x200/a289d8b411b87a2dfa9823c61cb05eb3bea0e7d4.gifv"width="100" height="50">
 <p align="right">We also plan on hosting games in the other avalible pluggins such as <br>
 Bannerfall (which is planned to be a longer series for anyone to join around the time of summer <br>
 and Pantheon once its out and we figure out how we could make hosting games of it fun <br>   
